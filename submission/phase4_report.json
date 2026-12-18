@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-7wz5owdpla-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-512908-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-278efc",
+    "chat_replies": 3,
+    "instance": "a4286766",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " daing thou taken he come your father?\n\nLEONTES:\nWhat is that I do your greature",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "775bdaa3",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
