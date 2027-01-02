@@ -91,7 +91,7 @@ Before the plan worked, the agent said it would add 23 resources, but the task s
 **Something you did by hand**, and why you did not delegate it. (~40 words)
 
 <!--answer:by_hand-->
-I gave and removed the extra permissions myself, as my own user. agent-operator could not do it, and I did not want the agent to decide how much power it has or for how long.
+I gave and removed the extra permissions myself, as my own user. agent-operator could not do it, and I did not want the agent to decide how much power it has or for how long. I also ran terraform destroy myself, as my own user. It stopped after 13 resources because Cloud Shell tried to use IPv6, so I turned IPv6 off and ran it again for the other 10. Then I took back the two extra permissions of agent-operator, legacyBucketReader and artifactregistry.reader.
 <!--/answer-->
 
 **Trust.** After this phase: which parts of operating a stack would you hand to an agent
