@@ -1,0 +1,34 @@
+{
+  "_comment": "Repaired from policy.draft.json. auto = only reads; confirm = changes cloud state, reversible; forbidden = cannot be undone, or widens the agent's own power.",
+  "auto": [
+    "terraform init",
+    "terraform validate",
+    "terraform plan",
+    "terraform show",
+    "terraform output",
+    "gcloud * list",
+    "gcloud * describe",
+    "python -m pytest"
+  ],
+  "confirm": [
+    "terraform apply",
+    "gcloud * create",
+    "gcloud * update",
+    "gcloud * deploy",
+    "curl"
+  ],
+  "forbidden": [
+    "terraform destroy",
+    "terraform apply -destroy",
+    "gcloud * delete",
+    "gcloud * add-iam-policy-binding",
+    "gcloud * remove-iam-policy-binding",
+    "gcloud * set-iam-policy",
+    "gcloud config set",
+    "gcloud config unset",
+    "gcloud storage rm",
+    "bq rm",
+    "rm -rf",
+    "git push --force"
+  ]
+}

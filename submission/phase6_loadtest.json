@@ -1,0 +1,39 @@
+{
+  "url": "https://chat-tf-7wz5owdpla-uc.a.run.app",
+  "service": "chat-tf",
+  "project": "eurecomgpt-512908",
+  "clients": 10,
+  "seconds": 300,
+  "window": {
+    "start": "2027-01-02T11:50:04.549798+00:00",
+    "end": "2027-01-02T11:56:24.601152+00:00"
+  },
+  "requests": 1035,
+  "errors": 8,
+  "error_rate": 0.0077,
+  "throughput_rps": 2.7,
+  "latency_ms": {
+    "p50": 166.7,
+    "p95": 10238.8,
+    "p99": 65241.2,
+    "max": 120049.7
+  },
+  "by_endpoint": {
+    "health": {
+      "n": 492,
+      "p50_ms": 129.9,
+      "p99_ms": 9190.3
+    },
+    "history": {
+      "n": 492,
+      "p50_ms": 176.2,
+      "p99_ms": 19642.7
+    },
+    "chat": {
+      "n": 43,
+      "p50_ms": 35989.0,
+      "p99_ms": 120049.7
+    }
+  },
+  "max_instances": 3
+}
